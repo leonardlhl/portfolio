@@ -17,3 +17,32 @@
 #open-active{border:1px solid #939997;padding:9px 14px;letter-spacing:.06em;font-size:13px}
 .detail-head{font-variant-numeric:tabular-nums}.intro p{letter-spacing:.08em}
 @media(max-width:700px){.identity{font-size:14px}.intro h1{font-size:20px}.detail-layout h2{font-size:24px}#position{font-size:25px}.intro{background:#eeeeeceb}footer button{padding:9px 10px}}
+
+.profile-heading {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  column-gap: clamp(16px, 3vw, 48px);
+}
+.cv-content .profile-heading { margin-top: 28px; }
+.cv-content .profile-heading h1 { margin-top: 0; }
+.profile .cv-download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-width: 58px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid #8b9093;
+  color: #191b1c;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-decoration: none;
+  touch-action: manipulation;
+}
+@media (hover: hover) { .profile .cv-download:hover { background: #e9eceb; } }
+@media (max-width: 400px) {
+  .cv-content .profile-heading h1 { font-size: clamp(28px, 9vw, 40px); }
+}

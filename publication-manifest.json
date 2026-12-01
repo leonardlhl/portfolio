@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T07:04:15.384Z",
+  "generatedAt": "2026-12-01T12:48:47.443Z",
   "projects": 13,
   "projectPages": 49,
   "videoPages": 1,
@@ -9,10 +9,6 @@
     {
       "file": "assets/page-layers/2026-v12-page-05-preview-signed-v1.webp",
       "bytes": 236510
-    },
-    {
-      "file": "assets/page-layers/2026-page-08-preview-signed-v1.webp",
-      "bytes": 148854
     },
     {
       "file": "assets/page-layers/2026-page-06-preview-signed-v1.webp",
@@ -27,6 +23,10 @@
       "bytes": 205458
     },
     {
+      "file": "assets/page-layers/2026-page-08-preview-signed-v1.webp",
+      "bytes": 148854
+    },
+    {
       "file": "assets/page-layers/2026-page-10-preview-signed-v1.webp",
       "bytes": 211512
     },
@@ -35,24 +35,24 @@
       "bytes": 160730
     },
     {
-      "file": "assets/page-layers/2026-page-12-preview-signed-v1.webp",
-      "bytes": 101362
-    },
-    {
       "file": "assets/page-layers/2026-page-13-preview-signed-v1.webp",
       "bytes": 145480
     },
     {
-      "file": "assets/page-layers/2026-page-16-preview-signed-v1.webp",
-      "bytes": 65600
+      "file": "assets/page-layers/2026-page-12-preview-signed-v1.webp",
+      "bytes": 101362
+    },
+    {
+      "file": "assets/page-layers/2026-page-15-preview-signed-v1.webp",
+      "bytes": 198488
     },
     {
       "file": "assets/page-layers/2026-page-14-preview-signed-v1.webp",
       "bytes": 272776
     },
     {
-      "file": "assets/page-layers/2026-page-15-preview-signed-v1.webp",
-      "bytes": 198488
+      "file": "assets/page-layers/2026-page-16-preview-signed-v1.webp",
+      "bytes": 65600
     },
     {
       "file": "assets/page-layers/2026-page-17-preview-signed-v1.webp",
@@ -75,20 +75,20 @@
       "bytes": 179126
     },
     {
-      "file": "assets/page-layers/2026-page-23-preview-signed-v1.webp",
-      "bytes": 162760
-    },
-    {
       "file": "assets/page-layers/2026-v12-page-22-preview-signed-v1.webp",
       "bytes": 180598
     },
     {
-      "file": "assets/page-layers/2026-v11-page-25-preview-signed-v1.webp",
-      "bytes": 143706
+      "file": "assets/page-layers/2026-page-23-preview-signed-v1.webp",
+      "bytes": 162760
     },
     {
       "file": "assets/page-layers/2026-page-24-preview-signed-v1.webp",
       "bytes": 111858
+    },
+    {
+      "file": "assets/page-layers/2026-v11-page-25-preview-signed-v1.webp",
+      "bytes": 143706
     },
     {
       "file": "assets/page-layers/2026-v12-page-26-preview-signed-v1.webp",
@@ -99,24 +99,24 @@
       "bytes": 263812
     },
     {
-      "file": "assets/page-layers/2026-page-28-preview-signed-v1.webp",
-      "bytes": 250078
-    },
-    {
-      "file": "assets/page-layers/2026-page-31-preview-signed-v1.webp",
-      "bytes": 251204
-    },
-    {
-      "file": "assets/page-layers/2026-page-32-preview-signed-v1.webp",
-      "bytes": 226970
+      "file": "assets/page-layers/2026-page-30-preview-signed-v1.webp",
+      "bytes": 69612
     },
     {
       "file": "assets/page-layers/2026-page-29-preview-signed-v1.webp",
       "bytes": 242594
     },
     {
-      "file": "assets/page-layers/2026-page-30-preview-signed-v1.webp",
-      "bytes": 69612
+      "file": "assets/page-layers/2026-page-32-preview-signed-v1.webp",
+      "bytes": 226970
+    },
+    {
+      "file": "assets/page-layers/2026-page-31-preview-signed-v1.webp",
+      "bytes": 251204
+    },
+    {
+      "file": "assets/page-layers/2026-page-28-preview-signed-v1.webp",
+      "bytes": 250078
     },
     {
       "file": "assets/page-layers/2026-page-33-preview-signed-v1.webp",
@@ -131,12 +131,12 @@
       "bytes": 268660
     },
     {
-      "file": "assets/page-layers/2026-page-37-preview-signed-v1.webp",
-      "bytes": 143866
-    },
-    {
       "file": "assets/page-layers/2026-page-36-preview-signed-v1.webp",
       "bytes": 243862
+    },
+    {
+      "file": "assets/page-layers/2026-page-37-preview-signed-v1.webp",
+      "bytes": 143866
     },
     {
       "file": "assets/page-layers/2026-v12-page-38-preview-signed-v1.webp",
@@ -147,36 +147,36 @@
       "bytes": 71238
     },
     {
-      "file": "assets/page-layers/2026-page-40-preview-signed-v1.webp",
-      "bytes": 271104
-    },
-    {
       "file": "assets/page-layers/2026-page-41-preview-signed-v1.webp",
       "bytes": 196982
+    },
+    {
+      "file": "assets/page-layers/2026-page-40-preview-signed-v1.webp",
+      "bytes": 271104
     },
     {
       "file": "assets/page-layers/2026-page-42-preview-signed-v1.webp",
       "bytes": 133068
     },
     {
-      "file": "assets/page-layers/2026-page-43-preview-signed-v1.webp",
-      "bytes": 202512
-    },
-    {
       "file": "assets/page-layers/2026-page-44-preview-signed-v1.webp",
       "bytes": 179670
+    },
+    {
+      "file": "assets/page-layers/2026-page-43-preview-signed-v1.webp",
+      "bytes": 202512
     },
     {
       "file": "assets/page-layers/2026-v12-page-45-preview-signed-v1.webp",
       "bytes": 165996
     },
     {
-      "file": "assets/page-layers/2026-page-47-preview-signed-v1.webp",
-      "bytes": 180868
-    },
-    {
       "file": "assets/page-layers/2026-page-46-preview-signed-v1.webp",
       "bytes": 209776
+    },
+    {
+      "file": "assets/page-layers/2026-page-47-preview-signed-v1.webp",
+      "bytes": 180868
     },
     {
       "file": "assets/page-layers/2026-v12-page-48-preview-signed-v1.webp",
@@ -512,11 +512,11 @@
     },
     {
       "file": "index.html",
-      "bytes": 11579
+      "bytes": 11577
     },
     {
       "file": "style.css",
-      "bytes": 6094
+      "bytes": 6837
     },
     {
       "file": "journey.css",
@@ -536,7 +536,7 @@
     },
     {
       "file": "cv.html",
-      "bytes": 6829
+      "bytes": 7135
     },
     {
       "file": "cv.css",
@@ -544,7 +544,7 @@
     },
     {
       "file": "cv-detail.html",
-      "bytes": 1643
+      "bytes": 1657
     },
     {
       "file": "cv-detail.css",
@@ -640,7 +640,7 @@
     },
     {
       "file": "m/index.html",
-      "bytes": 11630
+      "bytes": 11628
     },
     {
       "file": "m/mobile.js",
@@ -677,6 +677,10 @@
     {
       "file": "assets/audio/boccherini-minuet-solo-piano.mp3",
       "bytes": 285623
+    },
+    {
+      "file": "assets/cv/leonard-lo-cv.pdf",
+      "bytes": 36792
     },
     {
       "file": "assets/cursors/normal.svg",
@@ -735,6 +739,6 @@
       "bytes": 846
     }
   ],
-  "totalBytes": 44794156,
+  "totalBytes": 44832007,
   "externalAssets": []
 }
